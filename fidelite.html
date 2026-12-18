@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#B5121B">
+  <title>La carte de fidélité, Rosso Espresso</title>
+  <meta name="description" content="The Rosso loyalty card: seven coffees, and the eighth is ours.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Encode+Sans:wdth,wght@87.5..100,400..700&family=Unbounded:wght@500..800&display=swap">
+  <link rel="stylesheet" href="css/style.css?v=3">
+  <script src="js/data.js?v=3" defer></script>
+  <script src="js/main.js?v=3" defer></script>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true" focusable="false">
+    <symbol id="i-cup" viewBox="0 0 24 24"><path d="M4 9h13v4a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6V9z"/><path d="M17 10.5h1.2a2.6 2.6 0 0 1 0 5.2H16.4"/><path d="M8.5 3.5c-.7 1 .7 2 0 3M12.5 3.5c-.7 1 .7 2 0 3"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="8" cy="11" r="1.5"/><circle cx="12" cy="11" r="1.5"/><circle cx="16" cy="11" r="1.5"/><path d="M7 15.5h6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-qr" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><path d="M14 14h2.5v2.5M20 14v.01M14 20h.01M17 20h3v-3"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-stamp" viewBox="0 0 24 24"><circle cx="10.5" cy="12" r="6.5"/><path d="M17 10.2h1.4a1.8 1.8 0 0 1 0 3.6H17"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></symbol>
+    <symbol id="i-team" viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3"/><circle cx="16.5" cy="9.5" r="2.4"/><path d="M3.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5M14.5 14.3c.6-.2 1.3-.3 2-.3 2.2 0 3.8 1.5 4.3 4"/></symbol>
+  </svg>
+
+  <a class="skip" href="#main">Skip to the content</a>
+
+  <header class="topbar" data-topbar>
+    <a class="topbar__logo" href="index.html"><img src="assets/rosso-logo.png" alt="Rosso Espresso, home" width="650" height="141"></a>
+    <nav class="topbar__nav" aria-label="Main">
+      <a href="index.html#la-carte">Menu</a>
+      <a href="fidelite.html" aria-current="page">My card</a>
+      <a href="index.html#visit">Visit</a>
+    </nav>
+    <a class="status" href="index.html#visit" data-status>
+      <span class="status__dot" aria-hidden="true"></span>
+      <span data-status-text>Open 6:30 am to 2 pm</span>
+    </a>
+  </header>
+
+  <main id="main" data-fidelite>
+
+    <!-- Card (red) -->
+    <section class="fid-hero" aria-labelledby="fid-h1">
+      <div class="wrap fid-grid">
+        <h1 class="hp" id="fid-h1"><span class="hp__fr" lang="fr">La carte de fidélité</span> <span class="hp__en">Loyalty card</span></h1>
+        <p class="fid-title" data-fid-title><span>Seven coffees.</span> <span>The eighth is ours.</span></p>
+
+        <div class="lcard">
+          <div class="lcard__tilt">
+            <div class="lcard__inner">
+              <div class="lcard__face lcard__front">
+                <div class="lcard__band">
+                  <img src="assets/rosso-logo.png" alt="Rosso Espresso" width="650" height="141">
+                  <span lang="fr" data-card-tier>Carte de fidélité</span>
+                </div>
+                <ol class="lcard__slots" aria-label="Stamps">
+                  <li class="slot">1<span class="stamp"><svg aria-hidden="true"><use href="#i-stamp"/></svg></span></li>
+                  <li class="slot">2<span class="stamp"><svg aria-hidden="true"><use href="#i-stamp"/></svg></span></li>
+                  <li class="slot">3<span class="stamp"><svg aria-hidden="true"><use href="#i-stamp"/></svg></span></li>
+                  <li class="slot">4<span class="stamp"><svg aria-hidden="true"><use href="#i-stamp"/></svg></span></li>
+                  <li class="slot">5<span class="stamp"><svg aria-hidden="true"><use href="#i-stamp"/></svg></span></li>
+                  <li class="slot">6<span class="stamp"><svg aria-hidden="true"><use href="#i-stamp"/></svg></span></li>
+                  <li class="slot">7<span class="stamp"><svg aria-hidden="true"><use href="#i-stamp"/></svg></span></li>
+                  <li class="slot slot--free" aria-label="Eighth coffee, free"><span><b>8</b><span lang="fr">offert</span></span></li>
+                </ol>
+                <div class="lcard__foot"><span data-card-name>Your name</span><span data-card-num>Nº 0000 0000</span></div>
+              </div>
+              <div class="lcard__face lcard__back" aria-live="polite">
+                <span class="stamp"><svg aria-hidden="true"><use href="#i-stamp"/></svg></span>
+                <p class="lcard__back-fr" lang="fr">Le huitième est pour nous.</p>
+                <p>Your next coffee is free: any hot drink, up to regular.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- New visitor: join -->
+        <div data-view="join">
+          <form class="join" data-join novalidate>
+            <h2 class="join__title">Get your card</h2>
+            <p class="join__lede">Two details, no app. Your card is ready straight away.</p>
+            <div class="field">
+              <label for="f-name">First name</label>
+              <input id="f-name" name="firstname" type="text" autocomplete="given-name" autocapitalize="words" maxlength="30" required aria-describedby="f-name-err">
+              <p class="field__err" id="f-name-err" hidden></p>
+            </div>
+            <div class="field">
+              <label for="f-mobile">Mobile</label>
+              <input id="f-mobile" name="mobile" type="tel" inputmode="tel" autocomplete="tel" placeholder="0412 345 678" required aria-describedby="f-mobile-err">
+              <p class="field__err" id="f-mobile-err" hidden></p>
+            </div>
+            <button class="btn btn--rouge btn--block" type="submit">Get my card</button>
+            <p class="join__note">Prototype: what you type stays in this browser and is never sent anywhere.</p>
+          </form>
+        </div>
+
+        <!-- Member: card in use -->
+        <div data-view="member" hidden>
+          <p class="fid-progress" data-progress>Your first stamp is waiting at the counter.</p>
+          <div class="fid-actions">
+            <button type="button" class="btn btn--noir btn--block" data-open-code><svg class="icon" aria-hidden="true"><use href="#i-qr"/></svg>Show my code</button>
+          </div>
+          <div class="habitue">
+            <p data-habitue-text style="margin:0"></p>
+            <div class="habitue__pips" data-habitue-pips aria-hidden="true"></div>
+          </div>
+          <div class="demo">
+            <p class="demo__label">Demo controls for the pitch. Nothing is sent anywhere.</p>
+            <div class="demo__row">
+              <button type="button" class="btn btn--metal" data-demo-add>Demo: add a coffee</button>
+              <button type="button" class="btn btn--line" data-demo-reset>Reset</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Member history (black) -->
+    <section class="panel panel--noir" data-history-section hidden aria-labelledby="hist-title">
+      <div class="wrap">
+        <h2 class="hp" id="hist-title"><span class="hp__fr" lang="fr">Vos cafés</span> <span class="hp__en">Your coffees</span></h2>
+        <p class="history__empty" data-history-empty>No coffees yet. Show your code at the counter with your first one.</p>
+        <ul class="history__list" data-history></ul>
+      </div>
+    </section>
+
+    <!-- How it works (light) -->
+    <section class="panel panel--blanc" aria-labelledby="how-title">
+      <div class="wrap">
+        <h2 class="hp" id="how-title"><span class="hp__fr" lang="fr">Comment ça marche</span> <span class="hp__en">How it works</span></h2>
+        <ol class="steps">
+          <li><span class="steps__n" aria-hidden="true">1</span><div><h3>Join</h3><p>First name and mobile. Ten seconds, no app.</p></div></li>
+          <li><span class="steps__n" aria-hidden="true">2</span><div><h3>Show your code</h3><p>Open this page at the counter. The barista scans it.</p></div></li>
+          <li><span class="steps__n" aria-hidden="true">3</span><div><h3>Collect stamps</h3><p>One stamp for every coffee, any size.</p></div></li>
+          <li><span class="steps__n" aria-hidden="true">4</span><div><h3>The eighth is ours</h3><p>Seven stamps fill the card. Your next coffee is free.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Three cards (black) -->
+    <section class="panel panel--noir" aria-labelledby="tiers-title">
+      <div class="wrap">
+        <h2 class="hp" id="tiers-title"><span class="hp__fr" lang="fr">Trois cartes</span> <span class="hp__en">Three ways to collect</span></h2>
+        <div class="tiers__grid">
+          <div class="tiers__main">
+            <div>
+              <h3 lang="fr">La Carte</h3>
+              <p class="tiers__who">For everyone, free</p>
+              <p>Buy seven coffees and the eighth is on us. This is the card you get when you join.</p>
+            </div>
+            <div class="tiers__mini" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i class="off"></i><i class="off"></i><i class="free"></i></div>
+          </div>
+          <ul class="tiers__list">
+            <li class="tiers__row">
+              <span class="tiers__icon" aria-hidden="true"><svg class="icon"><use href="#i-star"/></svg></span>
+              <div>
+                <h3 lang="fr">L'Habitué</h3>
+                <p class="tiers__who">Yours automatically after five full cards</p>
+                <p>The same deal, plus one free extra with every coffee: oat milk, a syrup and so on.</p>
+              </div>
+            </li>
+            <li class="tiers__row">
+              <span class="tiers__icon" aria-hidden="true"><svg class="icon"><use href="#i-team"/></svg></span>
+              <div>
+                <h3 lang="fr">Le Bureau</h3>
+                <p class="tiers__who">For offices nearby</p>
+                <p>One shared card for the team. Everyone's coffees fill it, and the free ones go round.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rules (light) -->
+    <section class="panel panel--blanc" aria-labelledby="rules-title">
+      <div class="wrap">
+        <h2 class="hp" id="rules-title"><span class="hp__fr" lang="fr">Les règles</span> <span class="hp__en">The fine print</span></h2>
+        <ul class="rules">
+          <li>One stamp per coffee, any size.</li>
+          <li>The free coffee is any hot drink up to regular. For a large or an extra, pay the difference.</li>
+          <li>Stamps don't expire.</li>
+          <li>Bring your own cup: you still save <span data-fill="keepcup">50c</span>, and you still get your stamp.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="panel panel--noir foot">
+    <div class="wrap">
+      <img src="assets/rosso-logo.png" alt="Rosso Espresso" width="650" height="141" loading="lazy">
+      <p class="foot__addr">89 St Georges Terrace, Perth WA 6000</p>
+      <ul class="foot__links">
+        <li><a href="index.html#la-carte">Menu</a></li>
+        <li><a href="index.html#visit">Visit</a></li>
+        <li><a href="#" data-link="instagram" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="#" data-link="facebook" target="_blank" rel="noopener">Facebook</a></li>
+      </ul>
+      <p class="foot__proto">Concept prototype for Rosso Espresso. Not the live website. The card is a demo: details stay in this browser and the code is a placeholder.</p>
+    </div>
+  </footer>
+
+  <nav class="tabbar" aria-label="Quick links">
+    <a href="index.html#la-carte"><svg class="icon" aria-hidden="true"><use href="#i-cup"/></svg>Menu</a>
+    <a href="fidelite.html" class="tabbar__card" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-card"/></svg>My card<span class="tabbar__badge" data-card-badge hidden></span></a>
+    <a href="#" data-link="directions" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Directions</a>
+  </nav>
+
+  <dialog class="codesheet" id="codesheet" aria-labelledby="sheet-title">
+    <div class="codesheet__inner">
+      <button type="button" class="codesheet__close" data-close-code aria-label="Close the code"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      <p class="codesheet__hi" id="sheet-title" data-sheet-name>Your card</p>
+      <p class="codesheet__sub">Show this to the barista.</p>
+      <div class="codesheet__qr" data-sheet-qr></div>
+      <p class="codesheet__num" data-sheet-num></p>
+      <p class="codesheet__stamps" data-sheet-stamps></p>
+      <button type="button" class="btn btn--line" data-demo-scan>Demo: barista scans it</button>
+    </div>
+  </dialog>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+</body>
+</html>
