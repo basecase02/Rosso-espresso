@@ -1,0 +1,19 @@
+# Netlify reads this file automatically: no settings needed in the dashboard.
+
+[build]
+  # Copy only the site into dist/, so the brief and README are never published.
+  # Add any new top-level file or folder the site needs to this list.
+  command = "rm -rf dist && mkdir dist && cp -R index.html fidelite.html robots.txt css js assets dist/"
+  publish = "dist"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400, stale-while-revalidate=604800"

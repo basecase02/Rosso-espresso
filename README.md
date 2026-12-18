@@ -19,17 +19,17 @@ Then open http://localhost:8765/.
 
 ## Deploy
 
-The site is hosted on Vercel and connected to this repository:
+The site is hosted on Netlify and connected to this repository. Every push to `main` deploys to production, and every pull request gets its own deploy preview link.
 
-- Every push to `main` deploys to production.
-- Every other branch or pull request gets its own preview URL.
+To set it up again in a new Netlify site:
 
-To set it up again in a new Vercel project:
-
-1. In Vercel, choose **Add New → Project**, then import this repository.
-2. Set **Framework Preset** to **Other**. Leave the build command and output directory empty, and leave the root directory as `./`.
+1. In Netlify, choose **Add new site → Import an existing project → GitHub**, then pick this repository.
+2. Leave the build settings as Netlify fills them in. `netlify.toml` already sets the build command and the `dist` publish directory.
 3. Choose **Deploy**.
 
-`vercel.json` adds a `noindex` header to every page, because this is a concept prototype. `.vercelignore` keeps the Markdown files off the live site.
+`netlify.toml` does two things:
+
+- The build copies only the site files into `dist/`, so the brief and this README are never published. If you add a new top-level file or folder that the site needs, add it to the `cp` list in the build command.
+- It adds a `noindex` header to every page, because this is a concept prototype.
 
 After changing `css/style.css` or the JS files, bump the `?v=` number on their links in both HTML files. Browsers then fetch the new files instead of a cached copy.
